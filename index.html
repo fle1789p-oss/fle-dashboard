@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Référentiel</title>
+    <link rel="stylesheet" href="style_new.css">
+</head>
+<body>
+    <header>
+        <h1 id="app-title">Référentiel de Programmes</h1>
+        <div class="header-right">
+            <div class="lang-dropdown" id="lang-dropdown">
+                <button class="lang-btn" onclick="toggleLangMenu(event)">
+                    <span id="current-lang-label">Français</span>
+                    <span class="caret">▾</span>
+                </button>
+                <div class="lang-menu" id="lang-menu">
+                    <button data-lang="fr" onclick="setLang('fr')">🇫🇷 Français</button>
+                    <button data-lang="en" onclick="setLang('en')">🇬🇧 English</button>
+                    <button data-lang="fa" onclick="setLang('fa')">🇮🇷 فارسی</button>
+                    <button data-lang="tr" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+                </div>
+            </div>
+            <button id="theme-toggle" onclick="toggleTheme()" title="Mode jour/nuit">🌙</button>
+        </div>
+    </header>
+    <div class="container">
+        <aside id="tree"></aside>
+        <main>
+            <div class="display-box">
+                <h2 id="page-title">Sélectionnez un contenu…</h2>
+                <div id="content-area"></div>
+            </div>
+        </main>
+    </div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
